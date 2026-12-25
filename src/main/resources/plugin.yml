@@ -1,0 +1,16 @@
+name: Strength
+version: '${version}'
+main: de.notapng.strength.StrengthPlugin
+api-version: '26.3'
+depend:
+  - Nexo
+
+commands:
+  strength:
+    description: Zeigt und verwaltet deine Strength
+    usage: "/strength [set|withdraw|item|reload]"
+
+permissions:
+  strength.admin:
+    description: set, item und reload
+    default: op
