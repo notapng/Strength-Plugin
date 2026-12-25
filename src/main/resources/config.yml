@@ -1,0 +1,48 @@
+strength:
+  start: 0
+  min: 0
+  max: 5
+  # Angriffsschaden pro Punkt. 5 x 1.2 = 6 = Stärke II
+  damage-per-point: 1.2
+
+natural-death:
+  # Strength auch ohne Killer verlieren
+  lose-strength: false
+
+withdraw:
+  # Verhindert, unter den Startwert abzuheben
+  prevent-below-start: true
+
+item:
+  # ID aus plugins/Nexo/items/strength.yml
+  nexo-id: strength_item
+
+recipe:
+  enabled: true
+  shape:
+    - "GNG"
+    - "NSN"
+    - "GNG"
+  ingredients:
+    G: GOLDEN_APPLE
+    N: NETHERITE_INGOT
+    S: NETHER_STAR
+
+# Formatierung: https://docs.papermc.io/adventure/minimessage/format
+messages:
+  show: "<gray>Deine Strength: <red><strength></red>/<red><max></red>"
+  kill: "<green>+1 Strength! <gray>Du hast jetzt <red><strength></red>."
+  killed: "<red>-1 Strength! <gray>Du hast jetzt <red><strength></red>."
+  natural-death: "<red>-1 Strength! <gray>Du hast jetzt <red><strength></red>."
+  max-drop: "<gold>Du hast die maximale Strength. Das Item liegt beim Gegner."
+  consumed: "<green>+1 Strength! <gray>Du hast jetzt <red><strength></red>."
+  max-reached: "<red>Du hast bereits die maximale Strength."
+  withdrawn: "<gray>Du hast <red><amount></red> Strength abgehoben. Übrig: <red><strength></red>."
+  cannot-withdraw: "<red>So viel kannst du nicht abheben."
+  set: "<gray><player> hat jetzt <red><strength></red> Strength."
+  unknown-player: "<red>Spieler <player> wurde nicht gefunden."
+  item-missing: "<red>Das Strength Item ist in Nexo nicht geladen."
+  no-permission: "<red>Dafür hast du keine Berechtigung."
+  players-only: "<red>Nur Spieler können das."
+  reloaded: "<green>Config neu geladen."
+  usage: "<gray>/strength [set \\<spieler> \\<anzahl> | withdraw \\<anzahl> | item \\<anzahl> | reload]"

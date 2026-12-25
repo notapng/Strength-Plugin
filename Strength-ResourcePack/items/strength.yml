@@ -1,0 +1,8 @@
+# Ziel: plugins/Nexo/items/strength.yml
+strength_item:
+  itemname: "<gradient:#ff2d2d:#ff9a9a><bold>Strength"
+  material: PAPER
+  lore:
+    - "<gray>Rechtsklick: <red>+1 Strength"
+  Components:
+    item_model: strength:strength_item
