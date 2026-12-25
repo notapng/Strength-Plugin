@@ -4,7 +4,7 @@ Strength-SMP-Plugin für **Paper 26.3** (Java 25) mit **Nexo**. Kills geben Stre
 
 ## Installation
 
-1. JAR bauen (`./gradlew build`, Ergebnis in `build/libs/`) oder das Artifact `Strength-Plugin` aus GitHub Actions laden.
+1. JAR aus den [GitHub Releases](https://github.com/notapng/Strength-Plugin/releases) laden oder selbst bauen (`./gradlew build`, Ergebnis in `build/libs/`). Jeder Push erstellt ein Release mit JAR und `Strength-Nexo-Pack.zip`; Branches außer `main` werden als Pre-Release markiert.
 2. JAR nach `plugins/` legen (Nexo muss installiert sein).
 3. Resource Pack nach [Anleitung](Strength-ResourcePack/README.md) in Nexo installieren.
 4. Server neu starten.
