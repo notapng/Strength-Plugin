@@ -151,7 +151,7 @@ public final class StrengthPlugin extends JavaPlugin {
     }
 
     void registerRecipe() {
-        Bukkit.removeRecipe(recipeKey, true);
+        Bukkit.removeRecipe(recipeKey);
         if (!getConfig().getBoolean("recipe.enabled")) {
             return;
         }
@@ -171,7 +171,7 @@ public final class StrengthPlugin extends JavaPlugin {
                 }
                 recipe.setIngredient(symbol.charAt(0), material);
             }
-            Bukkit.addRecipe(recipe, true);
+            Bukkit.addRecipe(recipe);
             getServer().getOnlinePlayers().forEach(player -> player.discoverRecipe(recipeKey));
         } catch (IllegalArgumentException e) {
             getLogger().log(Level.WARNING, "Invalid recipe in config.yml", e);
