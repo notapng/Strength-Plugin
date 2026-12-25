@@ -12,7 +12,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("io.papermc.paper:paper-api:26.3.build.1411-stable")
+    compileOnly("io.papermc.paper:paper-api:26.3.build.+")
     compileOnly("com.nexomc:nexo:1.31.0") { isTransitive = false }
 
     testImplementation("org.junit.jupiter:junit-jupiter:6.1.3")
